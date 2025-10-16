@@ -32,7 +32,7 @@ const weAreNotFriends = (person) => {
 };
 
 const listHobbies = (person) => {
-  const list = []
+  let list = []
   for (let i = 0; i < person.hobbies.length; i++) {
     list.push([`Sara likes ${person.hobbies[i]}`])
   }
