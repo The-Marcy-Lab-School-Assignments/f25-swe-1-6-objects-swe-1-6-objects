@@ -1,6 +1,6 @@
 const coolGreeting = (person) => {
-  const coolDude = person.name.toUpperCase()
-  if (person.isCool = true) {
+  let coolDude = person.name.toUpperCase()
+  if (person.isCool === true) {
     return `What is UP ${coolDude}? How you been doin'?`
   } else {
     return `Greetings ${person.name}, how have you been lately?`
@@ -23,6 +23,7 @@ const carMaker = (name, maker, year) => {
   car.maker = maker
   car.year = year
   car.needsOilChange = false
+  return car
 };
 
 const weAreNotFriends = (person) => {
@@ -33,7 +34,7 @@ const weAreNotFriends = (person) => {
 const listHobbies = (person) => {
   const list = []
   for (let i = 0; i < person.hobbies.length; i++) {
-    list.push([`Sara likes ${hobbies[i]}`])
+    list.push([`Sara likes ${person.hobbies[i]}`])
   }
   return list
 };
