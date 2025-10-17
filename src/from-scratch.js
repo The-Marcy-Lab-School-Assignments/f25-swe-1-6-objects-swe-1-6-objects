@@ -40,9 +40,10 @@ const listHobbies = (person) => {
 };
 
 const getNextOpponent = (team) => {
-  for (let i = 0; i < team.length; i++) {
-    if (fighters.matches[i].teamName === teamName) {
-      return fighters.matches[0].teamName
+  let check
+  for (let i = 0; i < team.matches.length; i++) {
+    if (typeof team.matches === 'object') {
+      return team.matches[0].teamName
     } else {
       return null
     }
@@ -61,8 +62,11 @@ const listAllValues = (obj) => {
 
 const convertToMatrix = (arr) => {
   const matrix = []
-  for (i = 0; i < arr.length; i++) {
-    matrix.push(arr[i])
+  const keys = Object.keys(arr[0])
+  matrix.push(keys)
+  for (let i = 0; i < arr.length; i++) {
+    const column = arr[i]
+    matrix.push([column.name, column.breed, column.isAJerk, column.isPerfect])
   }
   return matrix
 };
