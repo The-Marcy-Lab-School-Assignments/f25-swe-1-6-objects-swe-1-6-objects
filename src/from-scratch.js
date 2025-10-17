@@ -42,12 +42,10 @@ const listHobbies = (person) => {
 const getNextOpponent = (team) => {
   let value = Object.values(team.matches)
   console.log(value.teamName)
-  for (let i = 0; i < keys.length; i++) {
-    if (value.teamName = 'teamName') {
-      return value[0].teamName
-    } else {
-      return null
-    }
+  if (value.teamName = 'teamName') {
+    return value[0].teamName
+  } else {
+    return null
   }
 };
 
