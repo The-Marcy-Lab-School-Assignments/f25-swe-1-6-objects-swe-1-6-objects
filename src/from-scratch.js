@@ -36,15 +36,15 @@ const listHobbies = (person) => {
   for (let i = 0; i < person.hobbies.length; i++) {
     list.push([`Sara likes ${person.hobbies[i]}`])
   }
-  return list
+  console.log(list)
 };
 
 const getNextOpponent = (team) => {
-  let keys = Object.keys(team.matches)
   let value = Object.values(team.matches)
+  console.log(value.teamName)
   for (let i = 0; i < keys.length; i++) {
-    if (keys[0] === 'teamName') {
-      return value[0]
+    if (value.teamName = 'teamName') {
+      return value[0].teamName
     } else {
       return null
     }
@@ -67,7 +67,7 @@ const convertToMatrix = (arr) => {
   const value = Object.values(arr[0])
   matrix.push(keys)
   for (let i = 0; i < arr.length; i++) {
-    const column = arr[i]
+    const column = value[i]
     matrix.push(column)
   }
   return matrix
