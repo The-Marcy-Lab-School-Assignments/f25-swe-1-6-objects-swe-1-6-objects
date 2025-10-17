@@ -35,7 +35,6 @@ const listHobbies = (person) => {
   let list = [];
   for (let i = 0; i < person.hobbies.length; i++) {
     list.push([`${person.name} likes ${person.hobbies[i]}`]);
-    console.log(list[i])
   }
   //console.log(list);
 };
