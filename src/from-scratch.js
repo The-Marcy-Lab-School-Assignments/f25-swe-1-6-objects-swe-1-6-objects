@@ -34,9 +34,9 @@ const weAreNotFriends = (person) => {
 const listHobbies = (person) => {
   let list = [];
   for (let i = 0; i < person.hobbies.length; i++) {
-    list.push(`${person.name} likes ${person.hobbies[i]}`);
+    list.push([`${person.name} likes ${person.hobbies[i]}.`]);
   }
-  console.log([list]);
+  return list;
 };
 
 
@@ -59,6 +59,7 @@ const listAllValues = (obj) => {
 };
 
 const convertToMatrix = (arr) => {
+  if (arr.length === 0) return []
   const matrix = []
   const keys = Object.keys(arr[0])
   matrix.push(keys)
